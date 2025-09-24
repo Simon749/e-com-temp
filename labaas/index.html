@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://unpkg.com/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Geist:wght@100..900&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../labaas/public/css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../public/images/favicon.ico" type="image/x-icon">
+    <title>Libaas</title>
+</head>
+
+<body>
+    <!-- header section start -->
+    <header>
+
+        <div class="nav container">
+            <!-- Logo and Menu Icon -->
+            <div class="nav-top-bar">
+                <a href="../" class="logo" title="logo">LIBAAS</a>
+                <div class="menu-icon">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+
+            <!-- nav icons -->
+            <div class="nav-icons">
+                <i class="ri-moon-fill" id="theme-toogle" title="Toggle Theme" aria-label="Toogle Theme Icon"></i>
+                <i class="ri-search-line" id="search-icon" title="Search Product" aria-label="Search Icon"></i>
+                <i class="ri-shopping-cart-line" id="cart-icon" title="View Your Shopping Cart"
+                    aria-label="Shopping Cart Icon"></i>
+                <i class="ri-user-line" id="user-icon" title="User Account" aria-label="User Account Icon"></i>
+            </div>
+
+            <!-- nav menu -->
+            <ul class="navbar" role="navigation">
+                <li><a href="#home" title="Go To Home">Home</a></li>
+                <li><a href="#category" title="View Your Categories">Category</a></li>
+                <li><a href="#popular" title="View Our Popular Products">Popular</a></li>
+                <li><a href="./pages/about.html" title="Learn About Us">About Us</a></li>
+                <li><a href="./pages/blog.html" title="View Our Daily Updates">Our Blog</a></li>
+                <li><a href="./pages/contact.html" title="Contact With Us">Contact Us</a>
+            </ul>
+
+
+            <!-- Search form -->
+
+            <div class="search-form">
+                <form action="#" method="post" onclick="(e) => {e.preventDefault();}">
+                    <h2>Search Product</h2>
+                    <input type="search" name="search" id="search-product" placeholder="enter product name..."
+                        aria-label="Search Product" required />
+                    <input type="submit" value="Search Now" class="btn">
+                </form>
+            </div>
+
+            <!-- Cart form (pop-up) -->
+            <div class="cart">
+                <div class="cart-content">
+                    <!-- Cart item 1 -->
+                    <div class="cart-box">
+                        <img src="../labaas/public/images/image.png" alt="">
+                        <div class="cart-text">
+                            <h3>Casual Tshirt</h3>
+                            <span>$ 50</span>
+                            <span>x <span>1</span></span>
+                        </div>
+                        <i class="ri-close-line" title="Remove Item" aria-label="Delete Item"></i>
+                    </div>
+
+                    <!-- cart item 2  -->
+                    <div class="cart-box">
+                        <img src="../labaas/public/images/image.png" alt="">
+                        <div class="cart-text">
+                            <h3>Casual Tshirt</h3>
+                            <span>$ 50</span>
+                            <span>x <span>1</span></span>
+                        </div>
+                        <i class="ri-close-line" title="Remove Item" aria-label="Delete Item"></i>
+                    </div>
+
+                    <!--total-->
+                    <div class="total">
+                        <h3>Items</h3>
+                        <p>Totol: $ <span>100</span></p>
+                    </div>
+
+
+                    <!-- checkout button -->
+                    <div class="button-container">
+                        <button class="btn clear-btn" title="Clear All Items">
+                            Clear All Items
+                            <i class="ri-delete-bin-6-line"></i>
+                        </button>
+                        <button class="btn" title="Proceed to Checkout">
+                            Proceed to Checkout
+                            <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- User form (pop-up) -->
+            <div class="login-form">
+                <form action="#" method="post" onclick="(e) => {e.preventDefault}">
+                    <h2>Login To Continue</h2>
+                    <input type="email" name="email" id="email" placeholder="Enter Your Email..."
+                        aria-label="Email Address" required />
+                    <input type="password" name="password" id="password" placeholder="Enter Your Password..."
+                        aria-label="Password" required />
+                    <a href="#" title="Recover Your Password">Forgot Password</a>
+                    <div class="button-container">
+                        <button type="submit" class="btn signup-btn" title="Create a New Account">
+                            Create Account
+                            <i class="ri-arrow-right-line"></i>
+                        </button>
+
+                        <button type="submit" class="btn signin-btn" title="Sign In to Your Account">
+                            Enter Account
+                            <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </header>
+
+   <!-- header section end -->
+
+   <!-- home section start -->
+
+     <section class="home container" id="home">
+        <div class="home-bg">
+            <h1>Summer Arrival Outfit</h1>
+            <p>Discover quality fashion that reflects your style and makes 
+               everyday enjoyable.
+            </p>
+           
+            <button class="btn">
+                <span>Explore Product</span>
+                <i class="ri-arrow-right-line"></i>
+            </button>
+        </div>
+
+        <div class="cat">
+            <div class="cat-bg cat-bg-1">
+                <h2>Where dreams meet <br> culture</h2>
+                <button class="btn">Shop Now</button>
+            </div>
+            <div class="cat-bg cat-bg-2">
+                <h2>Enchanting styles <br> for every woman</h2>
+                <button class="btn">Shop Now</button>
+            </div>
+        </div>
+     </section>
+
+   <!-- home section end -->
+    <script src="../labaas/public/js/main.js"></script>
+</body>
+
+</html>
